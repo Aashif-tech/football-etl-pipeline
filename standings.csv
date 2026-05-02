@@ -1,0 +1,21 @@
+id,team_name,rank_position,points,goal_difference,win_percentage,form_rating
+1,Liverpool,1,84,45,65.8,Excellent
+2,Arsenal,2,74,35,52.6,Excellent
+3,Manchester City,3,71,28,55.3,Excellent
+4,Chelsea,4,69,21,52.6,Good
+5,Newcastle,5,66,21,52.6,Good
+6,Aston Villa,6,66,7,50.0,Good
+7,Nottingham Forest,7,65,12,50.0,Good
+8,Brighton,8,61,7,42.1,Good
+9,Bournemouth,9,56,12,39.5,Good
+10,Brentford,10,56,9,42.1,Good
+11,Fulham,11,54,0,39.5,Good
+12,Crystal Palace,12,53,0,34.2,Good
+13,Everton,13,48,-2,28.9,Average
+14,West Ham,14,43,-16,28.9,Average
+15,Manchester United,15,42,-10,28.9,Average
+16,Wolves,16,42,-15,31.6,Average
+17,Tottenham,17,38,-1,28.9,Average
+18,Leicester,18,25,-47,15.8,Poor
+19,Ipswich,19,22,-46,10.5,Poor
+20,Southampton,20,12,-60,5.3,Poor
